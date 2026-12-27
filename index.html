@@ -415,18 +415,31 @@ document.querySelectorAll(innerWidth<560?'.pair .phone':'.grid .shot,.pair .phon
 const tilts=[...document.querySelectorAll('.t')].map(e=>[e,e.parentElement]);
 
 /* Rueda con peso: avanza menos y frena poco a poco */
-const PESO=.5;let goal=null,pos=0;
+const PESO=.5;let goal=null,pos=0,rate=6.5;
 const maxY=()=>document.documentElement.scrollHeight-innerHeight;
 addEventListener('wheel',e=>{if(e.ctrlKey||e.shiftKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;e.preventDefault();
- const d=e.deltaY*(e.deltaMode===1?34:e.deltaMode===2?innerHeight:1);if(goal===null)goal=pos=scrollY;goal=clamp(goal+d*PESO,0,maxY())},{passive:false});
+ const d=e.deltaY*(e.deltaMode===1?34:e.deltaMode===2?innerHeight:1);if(goal===null||rate!==6.5)goal=pos=scrollY;rate=6.5;goal=clamp(goal+d*PESO,0,maxY())},{passive:false});
 for(const t of['keydown','pointerdown','touchstart','hashchange'])addEventListener(t,()=>goal=null,{passive:true});
+
+/* Imán: al parar cerca de una escena, la página termina de llegar sola.
+   Tira solo hacia donde se iba, nunca con el teclado ni con el dedo puesto. */
+const IMAN=.34;let dir=1,prev=scrollY,idle=0,finger=false,keys=false;
+const stops=()=>{const Y=e=>e.getBoundingClientRect().top+scrollY,S=$('stage'),B=$('belt'),run=S.offsetHeight-innerHeight;
+ return [[0,.5],[run*.54,.75],[run*.92,.5],...['trabajo','fabrica','belt','wushuchamp','taller','trayectoria'].map(i=>[Y($(i)),IMAN]),[Y(B)+B.offsetHeight-innerHeight,.4],[maxY(),IMAN]]};
+const pull=()=>{if(finger||keys||goal!==null)return;const y=scrollY;let best=null;
+ for(const [t,r] of stops()){const d=(t-y)*dir;if(Math.abs(t-y)<2)return;if(d>-24&&d<r*innerHeight&&(best===null||Math.abs(t-y)<Math.abs(best-y)))best=t}
+ if(best!==null){pos=y;rate=4.2;goal=clamp(best,0,maxY())}};
+addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-prev)>.5&&(goal===null||rate===6.5))dir=y>prev?1:-1;prev=y;clearTimeout(idle);idle=setTimeout(pull,150)},{passive:true});
+addEventListener('touchstart',()=>{finger=true;keys=false},{passive:true});
+for(const t of['touchend','touchcancel'])addEventListener(t,e=>{finger=e.touches.length>0;clearTimeout(idle);idle=setTimeout(pull,170)},{passive:true});
+addEventListener('keydown',()=>keys=true);addEventListener('wheel',()=>keys=false,{passive:true});
 
 /* Portada: foco, PuntoZero y muro de proyectos */
 const hero=$('hero');let mx=0,my=0,tx=0,ty=0,sy=scrollY,last=0;
 hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1}});
 const wall=$('wall'),scene=$('scene'),pz=$('pz'),st=$('stage'),belt=$('belt'),strap=$('strap'),end=$('contacto');
 const frame=now=>{const dt=Math.min(.05,(now-last)/1000);last=now;sy+=(scrollY-sy)*Math.min(1,dt*14);const H=innerHeight;
- if(goal!==null){pos+=(goal-pos)*(1-Math.exp(-dt*6.5));if(Math.abs(goal-pos)<.5){pos=goal;goal=null}scrollTo({top:pos,behavior:'instant'})}
+ if(goal!==null){pos+=(goal-pos)*(1-Math.exp(-dt*rate));if(Math.abs(goal-pos)<.5){pos=goal;goal=null;rate=6.5}scrollTo({top:pos,behavior:'instant'})}
  const sh=st.offsetHeight;
  if(scrollY<sh){const p=clamp(sy/(sh-H)),a=ease(clamp(p/.34)),z=ease(clamp((p-.15)/.36)),k=ease(clamp((p-.56)/.3)),q=hero.style;
   mx+=(tx-mx)*.06;my+=(ty-my)*.06;for(const [n,v] of [['--a',a],['--z',z],['--w',k],['--mx',mx],['--my',my]])q.setProperty(n,v.toFixed(4));
