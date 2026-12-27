@@ -231,7 +231,7 @@ video{display:block;width:100%;height:auto}
  .scr figure+figure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}.scr .phone{width:100%}.wu figure+figure figcaption{font-size:18px;margin:0}
 
  .part .pair{gap:32px}.part .pair .phone{height:auto}.part .grid{padding-inline:16px;scroll-padding-inline:16px;gap:16px}.part .grid li,.part .grid li:nth-child(-n+4){flex-basis:min(66vw,40svh)}
- .arrows{display:none}.part .bench canvas{width:min(100%,46svh)}.part .bench{gap:22px}.part .bench article{display:block}.duel .scr{gap:18px}
+ .arrows{display:none}.duel .scr{gap:18px}
 }
 .part{overflow-x:clip}
 .part.pz h2{font-size:min(14.5vw,20svh,180px)}
@@ -242,12 +242,10 @@ video{display:block;width:100%;height:auto}
  .dots{display:none}
  .part{padding-block:30px}
  #destacados,#fabrica,#wushuchamp,#taller,#trayectoria{display:block;padding-block:0}
- .part .pair,.part .bench,.part .cv,.part.wu .duel{display:block;margin:0}
- .pair>article,.fab .top,.fab .lift,.duel>*,.bench>article,.cv>*{min-height:100svh;padding-block:30px;margin:0!important;scroll-snap-align:start;scroll-snap-stop:always;align-content:center}
- .pair>article:first-child,.bench>article,.cv>*,.duel>div:first-child{display:flex!important;flex-direction:column;justify-content:center;align-items:stretch}
- .bench>article>canvas{align-self:center}.pair>article a,.bench>article button{align-self:flex-start}
- .shop .top{padding-top:30px}.shop .bench>article:first-child{min-height:0;padding-top:16px;scroll-snap-align:none}
- .part .bench canvas{width:min(100%,38svh)}.shop .bench>article:last-child canvas{width:min(100%,52svh)}
+ .part .pair,.part .cv,.part.wu .duel{display:block;margin:0}
+ .pair>article,.duel>*,.cv>*{min-height:100svh;padding-block:30px;margin:0!important;scroll-snap-align:start;scroll-snap-stop:always;align-content:center}
+ .pair>article:first-child,.cv>*,.duel>div:first-child{display:flex!important;flex-direction:column;justify-content:center;align-items:stretch}
+ .pair>article a,.bench>article button{align-self:flex-start}
  .part .pair article:last-child{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
  .part.wu .duel{margin-inline:auto}.duel .scr{display:flex;flex-direction:column;justify-content:center;gap:18px}.duel .scr figure+figure{grid-template-columns:auto 1fr}.duel .scr .phone{width:11.5svh}.duel .side button{min-height:9svh}.duel .scr .mid button,.duel .clock~button{min-height:40px}
  #trabajo .feat .txt p:nth-of-type(2):not(:last-child){display:none}.part .job{padding:8px 0}.part .job p{font-size:15px;line-height:1.36}
@@ -283,29 +281,6 @@ video{display:block;width:100%;height:auto}
  .wu .game{grid-template-columns:1fr 1fr}.wu .mid{flex-direction:row;align-items:center;justify-content:space-between;padding:8px 10px}.wu .mid strong{margin-right:auto} .wu .side output{font-size:72px}.wu .pts button{min-height:58px;font-size:28px}.wu .side{padding:12px 10px 16px}.wu .mid{padding:8px;order:0}
  .code .repos h2{font-size:11vw}.code .repos li{padding-top:10px}.code .repos a{font-size:21px}
 }
-.street,#fn{display:none}
-@media(max-width:559px){
- .street,.cab{display:block;position:relative;overflow:hidden;width:100vw;margin-inline:calc(50% - 50vw);flex:1 1 0;min-height:180px;touch-action:pan-y;background:#100d20}
- .street video,.cab video{display:block;height:100%;width:auto;max-width:none;min-width:100%;object-fit:cover;image-rendering:pixelated;will-change:transform}
- .cab{aspect-ratio:auto;border-width:0 0 4px;border-radius:0}.street{border-bottom:4px solid #4a4175}
- #fabrica .top,#fabrica .lift{display:flex;flex-direction:column;gap:0;align-items:stretch;padding-block:0 26px}
- #fabrica h2{margin-top:22px}#fabrica .top p{font-size:16px;line-height:1.45;margin-top:12px}
- #fabrica .lift>div{display:contents}.cab{order:1}#floors{order:2}#fn{order:3}#ft{order:4}
- #fabrica .lift nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:16px}
- #fabrica .lift button{min-height:52px;padding:0;justify-content:center}#fabrica .lift button b{font-size:26px;width:auto}
- #floors span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
- #fn{display:block;font-size:28px;margin-top:18px}#fabrica #ft{font-size:17px;line-height:1.45;margin-top:6px;min-height:5.8em}
- #taller .in{display:grid;gap:0;grid-template-rows:auto minmax(0,1fr) auto;min-height:200svh}
- #taller .bench{display:contents}#taller .top{min-height:0;gap:0;padding:26px 0 0}#taller .top p{display:none}
- #taller .bench>article{min-height:0;padding:0 0 24px;justify-content:flex-start}
- #taller .bench>article:first-child{padding-top:16px;min-height:calc(100svh - 26px - 3*1.05*min(8.8vw,5.4svh))}
- #taller .bench>article:last-child{min-height:100svh}
- #taller .bench canvas{width:100vw;margin-inline:calc(50% - 50vw);align-self:auto;aspect-ratio:auto;flex:1 1 0;height:0;min-height:200px;border-radius:0}
- #taller #arm{max-height:118vw}
- #taller #bed{max-height:96vw}
- #taller .row{margin-top:14px}#taller h3{font-size:28px;margin:14px 0 4px}#taller .bench p{font-size:16px;line-height:1.42}
-}
-@media(max-width:559px) and (min-height:760px){#taller .top p{display:block;font-size:17px;line-height:1.4;margin-top:8px}#taller .bench>article:first-child{min-height:calc(100svh - 82px - 3*1.05*min(8.8vw,5.4svh))}#taller .bench p,#fabrica #ft{font-size:18px}#taller #arm{max-height:132vw}}
 .fin{background:#090a0e;color:#fff;overflow:hidden}
 .focos i{position:absolute;width:80vw;aspect-ratio:1;top:50%;margin-top:-40vw;border-radius:50%}
 .focos i:first-child{right:18vw;background:radial-gradient(closest-side,#d3202cb3,#d3202c33 55%,transparent)}.focos i+i{right:-38vw;background:radial-gradient(closest-side,#1c5fe0cc,#1c5fe040 55%,transparent)}
@@ -403,6 +378,33 @@ video{display:block;width:100%;height:auto}
  .part.oro h2{font-size:21svh}.tit{padding-bottom:0}.oro p{font-size:16px;margin-top:10px}.cinta{display:none}
  .part.fin h2{font-size:19svh}.fin p{font-size:16px;margin-top:8px}.fin .num{font-size:14svh;margin-top:10px}.btns{margin-top:10px;width:auto}.btns a{min-height:50px;font-size:18px}.mas{margin-top:6px;gap:0 22px}.mas a{font-size:16px;min-height:44px}
 }
+#fn,.tabs,.om{display:none}.om{font-style:normal}
+@media(max-width:559px){
+ .om{display:inline}p.om{display:block}
+ #fabrica .in,#taller .in{height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:16px 10px}
+ #fabrica .top,#taller .top{display:block;flex:none}
+ #fabrica .lift,#fabrica .lift>div{display:contents}
+ #fabrica .top p{font-size:16px;line-height:1.42;margin-top:6px}.fab .dos{display:none}
+ .cab{order:1;flex:0 1 calc(97.65vw + 6px);min-height:0;width:100vw;margin:10px calc(50% - 50vw) 0;aspect-ratio:auto;border-width:3px 0;border-radius:0}.cab video{height:100%;object-fit:cover;object-position:50% 100%;image-rendering:auto}
+ #floors{order:2;flex:none}#fn{order:3;flex:none;display:block;font-size:22px;margin-top:10px}#ft{order:4;flex:none}
+ #fabrica .lift nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:9px}
+ #fabrica .lift button{min-height:48px;padding:0;justify-content:center}#fabrica .lift button b{font-size:25px;width:auto}
+ #floors span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ #fabrica #ft{font-size:16px;line-height:1.38;margin-top:3px;min-height:4.14em}
+ .part#taller h2{font-size:min(7.9vw,5svh)}.shop .top p{display:none}
+ .tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;flex:none;margin-top:14px;padding:4px;border-radius:12px;background:#8c0f19}
+ .tabs button{font:inherit;font-size:17px;font-weight:750;color:#fff;background:none;border:0;border-radius:9px;min-height:44px;cursor:pointer;transition:background .2s,color .2s}
+ .tabs button[aria-pressed=true]{background:#fff;color:#a3131d}.tabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+ .part .bench{display:flex;gap:0;flex:0 1 calc(108vw + 190px);min-height:0;width:100vw;margin:12px calc(50% - 50vw) 0;overflow:auto hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}.bench::-webkit-scrollbar{display:none}
+ .part .bench>article{flex:0 0 100vw;display:flex;flex-direction:column;padding-inline:5vw;scroll-snap-align:start;scroll-snap-stop:always}
+ .part .bench canvas{flex:1 1 0;min-height:0;height:0;width:100vw;margin-inline:-5vw;aspect-ratio:auto;border-radius:0;touch-action:pan-x pan-y}
+ .bench .row{flex:none;margin-top:12px}.bench h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .part .bench p{flex:none;font-size:16px;line-height:1.42;margin-top:10px;min-height:5.68em}
+}
+@media(max-width:559px) and (max-height:624px){#fabrica .uno{display:none}}
+@media(max-width:559px) and (max-height:654px){#fabrica .in,#taller .in{padding-block:16px 10px}#fabrica #ft,.part .bench p{font-size:15px}}
+@media(max-width:559px) and (max-height:600px){#fabrica .in,#taller .in{padding-block:10px 6px}.cab{margin-top:8px}#fabrica .lift nav{margin-top:7px}#fabrica .lift button{min-height:44px}#fn{font-size:19px;margin-top:7px}#fabrica #ft,.part .bench p{font-size:14px;margin-top:2px}.tabs,.part .bench{margin-top:8px}.bench .row{margin-top:8px}}
+@media(max-width:559px) and (min-height:760px){.fab .dos{display:block}#fabrica .top p{font-size:17px}.shop .top p{display:block;font-size:17px;line-height:1.42;margin-top:8px}#fabrica #ft,.part .bench p{font-size:17px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.wall{opacity:.2!important}}
 </style><script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.className="js"</script></head><body>
 
@@ -427,9 +429,9 @@ video{display:block;width:100%;height:auto}
 <section class="part " id="clientes" data-n="Más webs"><div class="in"><div class="bar"><h2>Más webs de clientes</h2><div class="arrows"><button id="gprev" aria-label="Webs anteriores">←</button><button id="gnext" aria-label="Webs siguientes">→</button></div></div><ul class="grid" id="grid" tabindex="0" aria-label="Webs de clientes"></ul></div></section>
 
 <section class="part fab" id="fabrica" data-n="Fábrica"><div class="in">
- <div class="top"><div class="street" id="street"><video muted loop playsinline preload="none" poster="img/planta0.jpg" width="1030" height="520" src="img/planta0.mp4" aria-hidden="true"></video></div><h2>La Fábrica de PuntoZero: una oficina de agentes que prepara webs</h2>
- <div><p>Es nuestra software factory. Entra el encargo de un negocio y sale una web de demostración. Por el camino pasa por agentes que la redactan, la programan, le buscan fotos y la revisan.</p><p>Unos puestos usan IA (Codex, Claude y Antigravity) y otros son scripts en Python, porque no todo necesita un modelo. Se controla desde esta oficina.</p></div></div>
- <div class="lift"><nav aria-label="Plantas de la Fábrica" id="floors"></nav><div><div class="cab" id="cab"><video id="fv" muted loop playsinline preload="none" poster="img/planta1.jpg" width="1030" height="502" src="img/planta1.mp4" aria-label="Grabación de la oficina pixel-art de la Fábrica en modo simulación"></video></div><h3 id="fn">Planta 1: Producción</h3><p id="ft" aria-live="polite">El Jefe prepara el encargo, el Fotógrafo pone las imágenes y el Inspector prueba la web en tamaño móvil y ordenador.</p></div></div>
+ <div class="top"><h2>La Fábrica de PuntoZero<i class="nm">: una oficina de agentes que prepara webs</i></h2>
+ <div><p class="om uno">Nuestra software factory: entra un encargo y sale una web de demostración.</p><p class="nm">Es nuestra software factory. Entra el encargo de un negocio y sale una web de demostración. Por el camino pasa por agentes que la redactan, la programan, le buscan fotos y la revisan.</p><p class="dos">Unos puestos usan IA (Codex, Claude y Antigravity) y otros son scripts en Python, porque no todo necesita un modelo.<i class="nm"> Se controla desde esta oficina.</i></p></div></div>
+ <div class="lift"><nav aria-label="Plantas de la Fábrica" id="floors"></nav><div><div class="cab" id="cab"><video id="fv" muted loop playsinline preload="none" width="1030" height="502" aria-label="Grabación de la oficina pixel-art de la Fábrica en modo simulación"></video></div><h3 id="fn">Planta 1: Producción</h3><p id="ft" aria-live="polite">El Jefe prepara el encargo, el Fotógrafo pone las imágenes y el Inspector prueba la web en tamaño móvil y ordenador.</p></div></div>
 </div></section>
 
 <section class="part oro" id="campeon" data-n="Campeón"><div class="med" id="med"><canvas id="medal" role="img" aria-label="Medalla de oro en 3D con el texto Campeón del mundo 2025"></canvas></div>
@@ -445,9 +447,10 @@ video{display:block;width:100%;height:auto}
 
 <section class="part shop" id="taller" data-n="Taller"><div class="in">
  <div class="top"><h2>El taller: también construyo cosas que se tocan</h2><p>Del archivo a la pieza y del código al motor. Las dos máquinas de abajo se pueden usar.</p></div>
- <div class="bench">
- <article><canvas id="bed" role="img" aria-label="Impresora 3D imprimiendo capa a capa el llavero de Top Detail Garage"></canvas><div class="row"><button id="print">Imprimir otra vez</button><span id="layer">23 capas</span></div><h3>Impresión 3D</h3><p>Modelo piezas y las preparo para imprimir. Este es el archivo real del llavero de Top Detail Garage, sacado de su logo vectorial: 95 × 31 × 4,6 mm en capas de 0,2 y tres colores. Arrástralo para girarlo.</p></article>
- <article><canvas id="arm" role="img" aria-label="Brazo robótico dibujado que coge y apila cubos"></canvas><div class="row"><button id="auto">Que trabaje solo</button><span id="mode">En automático</span></div><h3>Brazo robótico</h3><p>Diseñé, monté y programé un brazo robótico con Arduino y C++. Esto es una simulación: guíalo con el ratón o con el dedo, y pulsa sobre un cubo para cogerlo o soltarlo.</p></article>
+ <div class="tabs" id="tabs" role="group" aria-label="Máquinas del taller"><button aria-pressed="true">Impresora 3D</button><button aria-pressed="false">Brazo robótico</button></div>
+ <div class="bench" id="bench">
+ <article><canvas id="bed" role="img" aria-label="Impresora 3D imprimiendo capa a capa el llavero de Top Detail Garage"></canvas><div class="row"><button id="print">Imprimir otra vez</button><span id="layer">23 capas</span></div><h3>Impresión 3D</h3><p>Modelo piezas y las preparo para imprimir. Este es el archivo real del llavero de Top Detail Garage<i class="nm">, sacado de su logo vectorial</i>: 95 × 31 × 4,6 mm en capas de 0,2 y tres colores.<i class="nm"> Arrástralo para girarlo.</i></p></article>
+ <article><canvas id="arm" role="img" aria-label="Brazo robótico dibujado que coge y apila cubos"></canvas><div class="row"><button id="auto">Que trabaje solo</button><span id="mode">En automático</span></div><h3>Brazo robótico</h3><p>Diseñé, monté y programé un brazo robótico con Arduino y C++. Esto es una simulación: <i class="nm">guíalo con el ratón o con el dedo, y pulsa sobre un cubo para cogerlo o soltarlo.</i><i class="om">toca un punto y va hacia él, o toca un cubo para cogerlo o soltarlo.</i></p></article>
  </div>
 </div></section>
 
@@ -497,7 +500,7 @@ const R=[
 ['PAS','PAS','Terminal interactiva para aprender programación de sistemas.']];
 grid.innerHTML=G.map(([i,t,d,u])=>`<li><a href="${u}"><div class="shot"><picture><source media="(max-width:559px)" srcset="img/${i}-movil.jpg"><img src="img/${i}.jpg" width="1200" height="750" loading="lazy" alt="Captura de la web de ${t}"></picture></div><h3>${t}</h3><p>${d}</p></a></li>`).join('');
 repos.innerHTML=R.map(([s,t,d])=>`<li><a class="go" href="${gh+s}">${t}</a><p>${d}</p></li>`).join('');
-const $=i=>document.getElementById(i),calm=!document.documentElement.classList.contains('js');
+const $=i=>document.getElementById(i),calm=!document.documentElement.classList.contains('js'),MV=matchMedia('(max-width:559px)');
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=t=>t*t*(3-2*t);
 
 /* Marcador */
@@ -521,23 +524,20 @@ $('undo').onclick=()=>{const l=log.pop();if(l){pts[l[0]]-=l[1];show()}};$('again
 ['0','Calle','El Buscador encuentra negocios sin web y el Organizador prepara rutas a pie para ir a visitarlos.'],
 ['-1','Sótano','Mantenimiento hace copias y limpieza de madrugada. Un vigilante comprueba que todo siga en pie.']];
 const cab=$('cab'),v=$('fv');let cur='1';
+/* En el móvil cada planta tiene su propia grabación, con las mesas en vertical */
+const put=()=>{if(MV.matches)v.poster=`img/movil${cur}.webp`;else if(cur==='1')v.poster='img/planta1.jpg';v.src=`img/${MV.matches?'movil':'planta'}${cur}.mp4`};put();MV.addEventListener('change',()=>{put();if(!calm)v.play().catch(()=>{})});
 $('floors').innerHTML=F.map(([n,t])=>`<button id="f${n}" data-n="${n}" aria-pressed="${n===cur}"><b>${n}</b><span>${t}</span></button>`).join('');
 $('floors').onclick=e=>{const b=e.target.closest('button');if(!b||b.dataset.n===cur)return;cur=b.dataset.n;for(const x of $('floors').children)x.setAttribute('aria-pressed',x===b);
- cab.classList.add('shut');setTimeout(()=>{v.src=`img/planta${cur}.mp4`;v.load();if(!calm)v.play().catch(()=>{});const open=()=>cab.classList.remove('shut');v.addEventListener('loadeddata',open,{once:true});setTimeout(open,1500);{const f=F.find(f=>f[0]===cur);$('ft').textContent=f[2];$('fn').textContent=`Planta ${f[0]}: ${f[1]}`}},calm?0:340)};
+ cab.classList.add('shut');setTimeout(()=>{put();v.load();if(!calm)v.play().catch(()=>{});const open=()=>cab.classList.remove('shut');v.addEventListener('loadeddata',open,{once:true});setTimeout(open,1500);{const f=F.find(f=>f[0]===cur);$('ft').textContent=f[2];$('fn').textContent=`Planta ${f[0]}: ${f[1]}`}},calm?0:340)};
 if(calm)v.preload='auto'}
 
 /* Lanza un bucle solo mientras el elemento se ve */
 const loop=(el,fn)=>{let on=false,l=0;const f=n=>{if(!on)return;fn(Math.min(.05,(n-l)/1000),n);l=n;requestAnimationFrame(f)};
 new IntersectionObserver(([e])=>{if(e.isIntersecting&&!on){on=true;l=performance.now();requestAnimationFrame(f)}else if(!e.isIntersecting)on=false}).observe(el)};
 
-/* En el móvil la oficina no cabe a lo ancho: se pasea sola y se puede arrastrar */
-for(const box of[$('street'),$('cab')]){const m=box.querySelector('video');let x=0,dir=1,rest=0,px=null,rg=0;
-const put=()=>{rg=Math.max(0,m.offsetWidth-box.clientWidth);x=clamp(x,0,rg);m.style.transform=rg>1?`translate3d(${-x}px,0,0)`:''};
-const mid=()=>{put();x=m.offsetWidth*({5:.3,2:.38,1:.36,'-1':.28}[(m.src.match(/planta(-?\d)/)||[])[1]]??.5)-box.clientWidth/2;put()};new ResizeObserver(mid).observe(m);m.addEventListener('loadedmetadata',mid);
-box.addEventListener('pointerdown',e=>{if(rg>1)px=e.clientX});
-box.addEventListener('pointermove',e=>{if(px===null)return;x-=e.clientX-px;px=e.clientX;rest=2.5;put()});
-for(const t of['pointerup','pointercancel','pointerleave'])box.addEventListener(t,()=>px=null);
-if(!calm)loop(box,dt=>{if(rg<2||px!==null)return;if(rest>0){rest-=dt;return}x+=dir*26*dt;if(x>=rg||x<=0){dir=x<=0?1:-1;rest=1.2}put()})}
+/* Taller en el móvil: las dos máquinas van en carrusel, con pestañas */
+{const b=$('bench'),T=[...$('tabs').children];T.forEach((t,i)=>t.onclick=()=>b.scrollTo({left:i*b.clientWidth,behavior:calm?'instant':'smooth'}));
+b.addEventListener('scroll',()=>{const k=Math.round(b.scrollLeft/b.clientWidth);T.forEach((t,i)=>t.setAttribute('aria-pressed',i===k))},{passive:true})}
 
 /* Brazo robótico: cinemática inversa de dos tramos */
 {const cv=$('arm'),g=cv.getContext('2d'),BX=130,BY=372,FL=400,L1=190,L2=185,S=44,HOME=[300,375,450];
@@ -599,7 +599,7 @@ const go=async()=>{if(started)return;started=true;try{
  const PR=11;let t=calm?PR+3:0,yaw=0,dyaw=0,pit=0,drag=null;
  const size=()=>{R.setPixelRatio(Math.min(devicePixelRatio||1,2));const w=cv.clientWidth,h=cv.clientHeight||w*.75;cam.aspect=w/h;cam.fov=2*Math.atan(Math.tan(16*Math.PI/180)*Math.max(1,4/3/cam.aspect))*180/Math.PI;cam.updateProjectionMatrix();R.setSize(w,h,false);R.render(sc,cam)};
  $('print').onclick=()=>{t=0;yaw=dyaw=pit=0};
- cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.012;pit=clamp(pit+(e.clientY-drag[1])*.008,-.5,.9);drag=[e.clientX,e.clientY];if(calm)step(0)};cv.onpointerup=cv.onpointercancel=()=>drag=null;
+ cv.onpointerdown=e=>{if(MV.matches&&e.pointerType==='touch')return;drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.012;pit=clamp(pit+(e.clientY-drag[1])*.008,-.5,.9);drag=[e.clientX,e.clientY];if(calm)step(0)};cv.onpointerup=cv.onpointercancel=()=>drag=null;
  const step=dt=>{t+=dt;const p=clamp(t/PR),n=Math.min(23,Math.floor(p*23)+1),done=clamp((t-PR)/1.6),e=ease(done),h=n*.2;
   lab.textContent=p<1?`Capa ${n} de 23`:'Pieza terminada, 23 capas';
   const a=t*7.3;head.position.set(Math.sin(a)*44*(1-e)-58*e,0,0);head.children.forEach(c=>{});noz.parent.position.z=0;gan.position.set(0,h+e*42,Math.sin(a*.37)*13*(1-e)-18*e);
@@ -660,6 +660,7 @@ addEventListener('scroll',mark,{passive:true});mark();
 if(!calm){
 const W=['topdetail','puropanda','fonso','primor','dynamic','suroc','shiara','caballos','nieto'];
 $('wall').innerHTML=[0,3,5,7].map(o=>'<div>'+[0,1,2,3,4,5].map(i=>`<img src="img/m-${W[(o+i*2)%9]}.jpg" width="560" height="350" alt="">`).join('')+'</div>').join('');
+if(MV.matches)document.querySelectorAll('h2 .nm').forEach(e=>e.remove());
 document.querySelectorAll('.part:not(.pz):not(.oro) h2').forEach(h=>{h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="rv" style="--i:${i}">${w}</span>`).join(' ')});
 document.querySelectorAll('.pair .phone,.grid .shot').forEach(e=>e.classList.add('t'));
 /* Cada parte se anima al entrar; PuntoZero se vuelve a dibujar en cada visita */
