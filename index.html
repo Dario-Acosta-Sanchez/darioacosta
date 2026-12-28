@@ -96,12 +96,6 @@ h1 i{display:inline-block;font-style:normal;animation:letter 1.1s cubic-bezier(.
 .wu .shot{border-color:#ffffff40}.wu figure{margin:0}.wu figcaption{margin-top:12px;font-size:15px}
 .facts{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-top:1px solid #ffffff59;padding-top:28px}
 .facts dt{font-size:26px;font-stretch:75%;font-weight:800;line-height:1.1;margin-bottom:6px}
-.cv{display:grid;grid-template-columns:1.35fr 1fr;gap:56px clamp(32px,6vw,96px)}
-.cv h2{margin-bottom:28px}
-.job{display:grid;grid-template-columns:120px 1fr;gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}
-.job span{color:var(--soft);font-variant-numeric:tabular-nums}.job h3{font-size:23px}.job p{margin-top:6px}
-.skills div{padding:14px 0;border-top:1px solid var(--line)}
-.skills dt{font-weight:750}.skills dd{color:var(--soft)}
 .repos{margin-top:clamp(56px,7vw,88px)}
 .repos ul{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
 .repos p{color:var(--soft);font-size:16px}
@@ -110,10 +104,6 @@ h1 i{display:inline-block;font-style:normal;animation:letter 1.1s cubic-bezier(.
 .js .t{transform:perspective(1300px) translateY(80px) rotateX(38deg) scale(.86);transition:transform 1.1s cubic-bezier(.16,1,.3,1) .12s}.js .on .t{transform:none}
 .t{transform-origin:50% 100%}
 video{display:block;width:100%;height:auto}
-.js .job,.js .skills div{border-color:transparent;position:relative}
-.js .job::before,.js .skills div::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:0 0;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.js .skills div::before{background:var(--blue)}
-.js .on .job::before,.js .on .skills div::before{transform:none}
 .game{position:relative;display:grid;grid-template-columns:1fr minmax(120px,.62fr) 1fr;background:#07080c;border-radius:10px;overflow:hidden;text-align:center;user-select:none}
 .side{padding:18px;display:grid;gap:12px;background:linear-gradient(#8d121b,#420a0f)}.side.b{background:linear-gradient(#0f3f91,#071f4b)}
 .side b{font-size:clamp(20px,2.6vw,32px);font-stretch:80%;font-weight:850;font-style:italic;line-height:1}
@@ -159,7 +149,6 @@ video{display:block;width:100%;height:auto}
 .duel p{margin-top:14px}.duel .scr{margin:0;gap:20px;grid-template-columns:minmax(0,3fr) minmax(0,1fr)}
 .duel .facts{margin-top:20px;padding-top:16px;gap:10px;grid-template-columns:minmax(0,1fr)}.duel .facts dt{font-size:21px;margin:0}.duel .facts dd{font-size:16px;line-height:1.4}
 .duel .side button{min-height:clamp(64px,13svh,120px)}
-.part .cv h2{margin-bottom:clamp(12px,2.4svh,26px)}.part .job{padding:clamp(8px,1.5svh,18px) 0}.part .job p{font-size:16px;line-height:1.42;margin-top:3px}.part .skills div{padding:clamp(6px,1.25svh,14px) 0;line-height:1.4}
 .code .repos{margin:0}.code .repos ul{margin-top:clamp(24px,5svh,56px);gap:clamp(24px,5svh,56px) 48px}.code .repos a{color:#fff;font-size:clamp(24px,2.4vw,32px);font-stretch:75%;font-weight:800;line-height:1.1}.code .repos p{color:#cfc6ea;font-size:18px;margin-top:8px}
 .dots{position:fixed;z-index:20;right:max(10px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:grid}
 .dots a{display:grid;place-items:center;width:26px;height:26px;position:relative}
@@ -174,10 +163,9 @@ video{display:block;width:100%;height:auto}
  .part .feat,.part .pair,.part .lift,.duel{grid-template-columns:minmax(0,1fr)}.part h2{font-size:min(9.6vw,44px)}.part.hero h2,.pz h2{font-size:min(14.5vw,20svh)}.dots{right:0}.dots a{width:20px;height:20px}.dots a::before{width:7px;height:7px}.dots a[aria-current]::before{height:16px}
  .me{bottom:2%;height:min(76%,132vw)}
  .says p{width:47%;font-size:15px;line-height:1.35}.says b{font-size:23px}
- .fab .top,.deck,.intro,.feat,.wu .top,.cv{grid-template-columns:minmax(0,1fr)}
+ .fab .top,.deck,.intro,.feat,.wu .top{grid-template-columns:minmax(0,1fr)}
  .pair,.facts{grid-template-columns:minmax(0,1fr)}.pair .phone{height:440px}
  .repos ul{grid-template-columns:minmax(0,1fr)}
- .job{grid-template-columns:minmax(0,1fr)}
  .lift{grid-template-columns:minmax(0,1fr)}.lift nav{grid-template-columns:repeat(3,minmax(0,1fr))}.lift button{flex-direction:column;gap:0;font-size:14px;padding:6px 4px;text-align:center}.cab{border-width:4px}
 }
 @media(max-width:559px){h1{display:grid;font-size:min(35vw,21svh);line-height:.84}h1>span+span{justify-self:end}.scene .name{top:58px}.me{height:min(66%,138vw);bottom:0}.glow{width:120vw}.scr{grid-template-columns:minmax(0,1fr)}.scr .phone{width:62%}}
@@ -198,14 +186,14 @@ video{display:block;width:100%;height:auto}
 @media(max-width:559px){
  .dots{display:none}
  .part{padding-block:30px}
- #destacados,#fabrica,#wushuchamp,#taller,#trayectoria{display:block;padding-block:0}
- .part .pair,.part .cv,.part.wu .duel{display:block;margin:0}
- .pair>article,.duel>*,.cv>*{min-height:100svh;padding-block:30px;margin:0!important;scroll-snap-align:start;scroll-snap-stop:always;align-content:center}
- .pair>article:first-child,.cv>*,.duel>div:first-child{display:flex!important;flex-direction:column;justify-content:center;align-items:stretch}
+ #destacados,#fabrica,#wushuchamp,#taller{display:block;padding-block:0}
+ .part .pair,.part.wu .duel{display:block;margin:0}
+ .pair>article,.duel>*{min-height:100svh;padding-block:30px;margin:0!important;scroll-snap-align:start;scroll-snap-stop:always;align-content:center}
+ .pair>article:first-child,.duel>div:first-child{display:flex!important;flex-direction:column;justify-content:center;align-items:stretch}
  .pair>article a{align-self:flex-start}
  .part .pair article:last-child{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
  .part.wu .duel{margin-inline:auto}.duel .scr{display:flex;flex-direction:column;justify-content:center;gap:18px}.duel .scr figure+figure{grid-template-columns:auto 1fr}.duel .scr .phone{width:11.5svh}.duel .side button{min-height:9svh}.duel .scr .mid button,.duel .clock~button{min-height:40px}
- #trabajo .feat .txt p:nth-of-type(2):not(:last-child){display:none}.part .job{padding:8px 0}.part .job p{font-size:15px;line-height:1.36}
+ #trabajo .feat .txt p:nth-of-type(2):not(:last-child){display:none}
  #trabajo .intro p{font-size:16px;line-height:1.45}#trabajo .feat{gap:18px;margin-top:18px}#trabajo .feat p{font-size:16px;line-height:1.42}.part h2{font-size:min(8.8vw,5.4svh)}
  .code .repos ul{grid-template-columns:1fr 1fr;gap:26px 20px}.code .repos a{font-size:21px}.code .repos p{font-size:15px;line-height:1.4}
 }
@@ -293,38 +281,32 @@ video{display:block;width:100%;height:auto}
  .part.oro h2{font-size:min(20.6vw,12.6svh)}.oro p{font-size:16px;margin-top:10px;max-width:none}.cinta{bottom:4.5svh;height:50px}.corre{font-size:26px}
 }
 @media(max-width:760px) and (max-height:680px){.med{height:49svh}}
-.job b{font-weight:750}
 @media(min-width:560px) and (max-width:1000px){.ring{grid-template-columns:minmax(0,1fr);gap:34px}.wu .kit{width:min(100%,72svh)}.say p{max-width:60ch}}
 .cifras{display:flex;gap:clamp(16px,2vw,30px);margin:18px 0 0}.cifras div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
 .cifras dd{font-size:clamp(40px,4vw,58px);font-stretch:70%;font-weight:900;line-height:.95;font-variant-numeric:tabular-nums}.cifras dt{font-size:15px;line-height:1.25;margin-top:4px;max-width:11ch}
 .say ul{margin-top:18px;gap:8px}
-@media(min-width:760px) and (max-height:760px){.say p{font-size:16px;margin-top:11px}.cifras{margin-top:12px}.say ul{margin-top:12px;gap:5px;font-size:15px}.part .job p{font-size:15px;line-height:1.36}.part .job{padding:7px 0}}
-@media(max-width:559px){.say p{font-size:16px;line-height:1.45;margin-top:13px}.say .lead{font-size:25px}.say ul{font-size:16px;gap:8px;margin-top:16px}.cifras{gap:26px;margin-top:16px}.cifras dd{font-size:50px}.intro{gap:12px}#trabajo .feat{margin-top:14px}#trabajo .duo{padding-bottom:5%}.job{gap:1px}.part .job{padding:7px 0}.job span{font-size:14px;line-height:1.3}.job h3{font-size:21px}#trayectoria .cv>*{padding-block:22px}}
+@media(min-width:760px) and (max-height:760px){.say p{font-size:16px;margin-top:11px}.cifras{margin-top:12px}.say ul{margin-top:12px;gap:5px;font-size:15px}}
+@media(max-width:559px){.say p{font-size:16px;line-height:1.45;margin-top:13px}.say .lead{font-size:25px}.say ul{font-size:16px;gap:8px;margin-top:16px}.cifras{gap:26px;margin-top:16px}.cifras dd{font-size:50px}.intro{gap:12px}#trabajo .feat{margin-top:14px}#trabajo .duo{padding-bottom:5%}}
 .code .repos ul{row-gap:0!important}.code .repos li{position:relative;display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0;padding-bottom:clamp(20px,4.6svh,50px)}.code .repos a{align-self:start;min-height:0}.code .repos a::after{content:"";position:absolute;inset:0}
 .nm,.nx{font-style:normal}
-@media(min-width:560px) and (max-width:1000px){.wu .kit{width:min(100%,57svh)}.part .cv{grid-template-columns:1.6fr 1fr;gap:32px}.part .job{grid-template-columns:78px 1fr;gap:4px 14px}.part .job p{font-size:15.5px}.part .job span,.part .skills dd{font-size:15px}}
+@media(min-width:560px) and (max-width:1000px){.wu .kit{width:min(100%,57svh)}}
 @media(max-width:559px){
  .nm{display:none}
- .part .job{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px;padding:10px 0}.job>div{display:contents}.job h3{order:1;font-size:20px}.job span{order:2;font-size:14px;white-space:nowrap}.part .job p{order:3;flex:0 0 100%;margin-top:3px}
  .say li{text-wrap:balance}
  .wu .mid{display:flex;padding:8px 10px;gap:8px}.wu .mid strong{font-size:46px}.wu .mid button{min-height:46px;padding:0 13px}
  .code .repos p{margin-top:8px}.code .repos li{padding-bottom:22px}
  .mas li:first-child{flex:0 0 100%}
 }
 @media(max-width:559px) and (max-height:760px){.nx{display:none}}
-@media(min-width:380px) and (max-width:559px) and (min-height:691px){.part .job p{font-size:15.6px;line-height:1.37}#trayectoria .cv>*{padding-block:22px}}
 @media(max-width:559px) and (max-height:690px){
  #trabajo{padding-block:22px}#trabajo .intro{gap:8px}#trabajo .feat{margin-top:12px;gap:12px}#trabajo .duo{padding-right:14%}#trabajo .txt p{margin:6px 0 2px}
- #trayectoria .cv>*{padding-block:16px}.part .cv h2{margin-bottom:8px}.part .job{padding:7px 0}.part .skills div{padding:6px 0}.skills dd{font-size:16px;line-height:1.35}
  .part.code{padding-block:22px}.code .repos ul{margin-top:20px;column-gap:20px}.code .repos li{padding-bottom:16px}
 }
-@media(max-width:379px){.part .job{gap:0 6px}.job h3{font-size:18.5px}.job span{font-size:13.5px}}
-@media(max-width:379px) and (max-height:690px){.part .job p{font-size:14.5px}#trayectoria .cv>*{padding-block:12px}}
 @media(max-width:559px) and (max-height:600px){
  #trabajo .txt p:first-of-type,.cifras+p{display:none}
  .yo{height:45svh;top:0}.part.oro h2{font-size:11svh}.part.oro .med{height:46svh}
  .code .repos h2{font-size:7.7vw}.code .repos ul{margin-top:12px;column-gap:18px}.code .repos li{padding:8px 0 14px}.code .repos a{font-size:20px}.code .repos p{margin-top:5px;font-size:14px;line-height:1.36}
- .wu .side output{font-size:56px}.wu .kit{padding-block:14px!important;gap:12px}.wu .pts button{min-height:50px}.part .job p{font-size:14px;line-height:1.33}.skills dd{font-size:15px}
+ .wu .side output{font-size:56px}.wu .kit{padding-block:14px!important;gap:12px}.wu .pts button{min-height:50px}
 }
 @media(min-width:560px) and (max-height:500px) and (pointer:coarse){
  html.js{scroll-snap-type:none}.dots{display:none}.part{padding-block:24px}
@@ -381,9 +363,9 @@ video{display:block;width:100%;height:auto}
 .chat.fuera{opacity:0;visibility:hidden;transform:scale(.4)}.js .chat{animation:sale .6s 2.3s cubic-bezier(.2,1.5,.4,1) backwards}@keyframes sale{from{transform:scale(0)}}
 @media(max-width:559px){.chat{height:52px;min-width:52px;right:12px;bottom:12px}.chat svg{width:29px;height:29px;margin:0 11.5px}}
 @media(max-width:1400px){.foot{padding-bottom:84px}}
-@media(max-width:559px){.foot{padding-bottom:72px}#fabrica #ft{padding-right:58px}.wu .tab figcaption{padding-right:52px}.skills div:last-child dd{padding-right:44px}}
+@media(max-width:559px){.foot{padding-bottom:72px}#fabrica #ft{padding-right:58px}.wu .tab figcaption{padding-right:52px}}
 @media(max-width:559px) and (max-height:760px){#fabrica #ft{font-size:15px}}
-@media(max-width:559px) and (max-height:600px){.rot p{display:none}#fabrica #ft{font-size:14px}.part .job:last-child{padding-right:54px}}
+@media(max-width:559px) and (max-height:600px){.rot p{display:none}#fabrica #ft{font-size:14px}}
 .part.giro{display:flex;flex-direction:column;align-items:center;justify-content:space-between;height:100svh;min-height:480px;padding:clamp(20px,4.4svh,46px) 0 clamp(18px,4.4svh,44px);overflow:hidden;color:#fff;text-align:center;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;background:radial-gradient(60vw 62vh at 10% 48%,#c81f2ba6,transparent 70%),radial-gradient(60vw 62vh at 90% 48%,#1c5fe0a6,transparent 70%),#090a0e}
 .giro.coge{cursor:grabbing}.giro h2{position:relative;z-index:2;margin:0;padding:0 5vw}
 .pista{flex:1;width:100%;min-height:0;container-type:size;perspective:1500px;perspective-origin:50% 34%;display:grid;place-items:center}
@@ -399,6 +381,59 @@ video{display:block;width:100%;height:auto}
 @media(max-width:559px){.part.giro{padding-bottom:74px}.fic p{font-size:17px;line-height:1.3;min-height:2.6em;text-wrap:balance}.fic .row{gap:10px}}
 @media(max-width:559px) and (max-height:600px){.fic p{font-size:16px}.part.giro{padding-top:14px}}
 @media(pointer:coarse) and (max-height:500px){.part.giro{min-height:0;padding-block:10px}.giro h2{font-size:26px}.fic h3{font-size:26px}.fic p{font-size:15px;margin:2px 0 0}.fic{gap:6px}.fic .row a,.fic button{min-height:44px;height:44px}.fic button{width:44px}}
+.cabe{display:flex;justify-content:space-between;align-items:center;gap:8px 28px}
+.vida .in{display:flex;flex-direction:column;gap:clamp(10px,2.5svh,28px)}.part.vida{padding-block:clamp(18px,4.6svh,60px)}.ya{background:var(--gold);color:#15161a;font-weight:800;font-size:19px;line-height:1.1;padding:12px 18px;border-radius:8px;white-space:nowrap}
+.crono{position:relative;padding-top:30px}.anos{position:absolute;inset:0;display:grid;grid-template-columns:repeat(8,1fr)}.anos i{font-style:normal;font-weight:700;font-size:15px;color:var(--soft);border-left:1px solid var(--line);padding-left:7px;line-height:22px;font-variant-numeric:tabular-nums}
+.crono ul{position:relative;display:grid;gap:clamp(3px,.7svh,6px);padding:0;margin:0}.crono li{grid-column:1;position:relative;margin-left:var(--a);width:var(--w);height:clamp(20px,3.5svh,32px);border-radius:4px;color:#fff;font-weight:750;font-size:clamp(14px,1.8svh,16px);line-height:1;display:flex;align-items:center;padding-left:10px;white-space:nowrap;background:var(--k)}
+.pzb{--k:var(--red)}.crono li.pzb{height:clamp(28px,5svh,44px);font-size:clamp(17px,2.5svh,22px);font-stretch:80%;font-weight:850}.gra{--k:var(--blue)}.gra b{position:absolute;inset:0 0 0 auto;background:repeating-linear-gradient(115deg,#ffffff40 0 5px,transparent 5px 11px)}.gra span{position:relative;z-index:1}
+.cga{--k:light-dark(#15161a,#e9e9e6)}.cga span{position:absolute;right:calc(100% + 9px);color:var(--ink)}.con{--k:#5c4aa8}.cam{--k:#6d6f78}.crono .lib{--k:var(--gold);color:#15161a;grid-row:5;padding-left:14px;border-radius:0 4px 4px 0}.crono .cam{grid-row:5}
+.hoy{position:absolute;top:0;bottom:-6px;width:3px;margin-left:-1px;background:var(--ink);z-index:2}.hoy span{position:absolute;top:0;right:0;background:var(--ink);color:var(--bg);font-size:15px;font-weight:800;line-height:24px;padding:0 9px;border-radius:4px}
+.js .crono li{clip-path:inset(0 100% 0 0)}.js .crono .cga{clip-path:inset(0 100% 0 -120px)}.js .on .crono li{clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.3,.8,.2,1) .25s}.js .on .crono .cga{clip-path:inset(0 0 0 -120px);transition-delay:1s}.js .on .crono .lib{transition-delay:1.25s}
+.hechos{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:clamp(12px,2.6svh,28px) clamp(22px,3vw,44px)}
+.hechos h3{font-size:clamp(20px,2.7svh,25px)}.hechos time{display:block;color:var(--soft);font-weight:600;font-size:15px;line-height:1.5}.hechos p{font-size:clamp(15.5px,1.95svh,17px);line-height:1.42;margin-top:3px}.hechos b{font-weight:750}
+.gran{grid-row:1/3;position:relative;background:var(--red);color:#fff;padding:clamp(14px,2.8svh,28px) clamp(20px,2.4vw,34px) clamp(14px,2.6svh,26px) 0;display:flex;flex-direction:column}.gran::before{content:"";position:absolute;inset:0 100% 0 -50vw;background:var(--red);margin-right:-1px}
+.hechos .gran h3{font-size:clamp(27px,4.4svh,40px)}.hechos .gran time{color:#ffe1e2}.hechos .gran p{font-size:clamp(16px,2.1svh,18px);margin-top:8px}
+.num2{margin-top:auto;padding-top:12px;display:flex;flex-wrap:wrap;gap:6px clamp(18px,2vw,32px)}.num2 dl{display:flex;gap:clamp(12px,1.15vw,22px);position:relative;padding-top:22px}.num2 dl::before{content:"En PuntoZero";position:absolute;top:0;left:0;right:0;font-size:15px;line-height:18px;font-weight:700;white-space:nowrap}.num2 [data-t]::before{content:attr(data-t)}
+.num2 dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.num2 dd{font-size:clamp(34px,5.4svh,52px);font-stretch:66%;font-weight:900;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}.num2 dt{font-size:15px;font-stretch:90%;line-height:1.2;white-space:nowrap}.rk .cabe i{font-style:normal}
+.part.rk{background:var(--gold);color:#15161a;overflow:hidden}.rk .in{display:flex;flex-direction:column;gap:clamp(12px,2.6svh,26px);height:100%}.part.rk{height:100svh;min-height:520px;align-items:stretch}.rk .cabe p{font-size:19px;font-weight:600}
+.rack{position:relative;flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:clamp(34px,5vw,84px)}
+#hilos{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:1;pointer-events:none;fill:none;stroke-linecap:round}
+.pan{position:relative;padding:clamp(12px,2.2svh,24px) clamp(16px,1.8vw,28px)}.pan::before{content:"";position:absolute;inset:0;z-index:0;border-radius:10px;background:radial-gradient(circle at 12px 12px,#6f727d 0 4px,transparent 4.6px),radial-gradient(circle at calc(100% - 12px) 12px,#6f727d 0 4px,transparent 4.6px),radial-gradient(circle at 12px calc(100% - 12px),#6f727d 0 4px,transparent 4.6px),radial-gradient(circle at calc(100% - 12px) calc(100% - 12px),#6f727d 0 4px,transparent 4.6px),linear-gradient(#22242c,#15161b);box-shadow:0 18px 40px #6b520059}
+.gru{display:none}#tomas{position:relative;height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:4px}
+.fil{display:grid;grid-template-columns:98px minmax(0,1fr);gap:12px;align-items:start}.fil b{color:var(--gold);font-weight:750;font-size:16px;line-height:clamp(30px,4.6svh,40px)}.fil div{display:flex;flex-wrap:wrap;gap:clamp(4px,.8svh,8px) 8px}
+.fil button{position:relative;z-index:2;font:inherit;font-size:clamp(15px,1.95svh,17px);font-stretch:88%;font-weight:650;line-height:1;color:#f1f1ee;background:#2d3039;border:0;border-radius:6px;min-height:clamp(30px,4.6svh,40px);padding:0 11px 0 8px;display:flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.fil i{flex:none;width:16px;height:16px;border-radius:50%;background:#07080c;border:3px solid #858894}.fil button[aria-pressed=true]{background:#fff;color:#15161a}.fil button[aria-pressed=true] i{background:var(--c,#ff3d48);border-color:#15161a}
+.rk button:focus-visible{outline:3px solid #fff;outline-offset:2px}@media(hover:hover){.fil button:not([aria-pressed=true]):hover{background:#454956}}
+.uds{position:relative;display:flex;flex-direction:column;gap:clamp(3px,.6svh,6px);margin:0;padding:0}.uds li{position:relative;z-index:2;flex:0 0 clamp(28px,4.5svh,42px);background:#15161b;color:#c4c6cf;border-radius:6px;padding:0 18px 0 24px;display:flex;flex-direction:column;justify-content:center;transition:flex .45s cubic-bezier(.2,.9,.2,1),background .25s,color .25s}
+.uds button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}.uds li{cursor:pointer}@media(hover:hover){.uds li:not(.luz):hover{background:#33363f;color:#fff}}.uds small{display:none;font-size:clamp(15px,1.9svh,17px);line-height:1.4;margin-top:clamp(6px,1.4svh,14px);color:#55575f}.uds.uno .luz small:not(:empty){display:block}
+.uds h3{font-size:clamp(16px,2.2svh,19px);font-weight:700;font-stretch:84%;line-height:1.1;transition:font-size .3s}.uds p{display:none;font-size:clamp(16px,2.2svh,20px);line-height:1.35;margin-top:6px}
+.uds i{position:absolute;left:-7px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:4px;background:#07080c;border:3px solid #6f727d}.uds .luz{flex:1 1 74px;background:#fff;color:#15161a;box-shadow:0 14px 30px #6b520059}.uds .luz h3{font-size:clamp(20px,3svh,27px);font-weight:850}.uds .luz p{display:block}.js .uds .luz p{animation:up .45s cubic-bezier(.16,1,.3,1) .12s both}.uds .luz i{background:var(--c);border-color:#07080c}
+.lg{font-style:normal}.vida i{font-style:normal}
+@media(min-width:560px) and (max-width:1000px){.hechos{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}.gran{grid-row:auto;grid-column:1/-1}.num2{padding-top:18px}.vida .lg,.vida .nm{display:none}.crono li,.crono li.pzb{font-size:14px;font-stretch:72%;padding-left:7px}.crono .lib{padding-left:9px}.gru button{font-size:16px}}
+@media(max-width:1000px){
+ .pc{display:none}.rk .in{gap:20px}.rack{display:flex;flex-direction:column;gap:60px;margin-bottom:60px}.pan{padding:20px 22px 24px}
+ .gru{position:relative;z-index:2;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin-bottom:18px}.gru button{font:inherit;font-size:17px;font-stretch:80%;font-weight:750;min-height:48px;padding:0;border:0;border-radius:6px;background:none;color:var(--gold);cursor:pointer}.gru button[aria-pressed=true]{background:var(--gold);color:#15161a}
+ #tomas{height:auto;display:block}.fil{display:none}.fil.ve{display:block}.fil b{display:none}.fil div{gap:8px}.fil button{min-height:48px;font-size:18px}
+ .uds{flex:1;min-height:0;flex-direction:row;gap:12px;align-items:stretch}.uds li{display:none;cursor:auto}.uds button{pointer-events:none}.uds .luz{display:flex;flex:1 1 0;padding:26px 26px 20px;justify-content:flex-start;max-height:340px}.uds .luz h3{font-size:32px}.uds .luz p,.uds small{font-size:20px}.uds i{left:26px;top:0}
+}
+@media(max-width:559px){
+ .part.vida,.part.rk{padding-block:18px 14px}.vida .in{gap:10px}.cabe h2{white-space:nowrap}.ya{font-size:15px;font-stretch:88%;padding:8px 10px}.crono{display:none}
+ .hechos{display:flex;flex-direction:column;gap:9px}.hechos article:not(.gran){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 8px;border-top:1px solid var(--line);padding-top:8px}.hechos h3{font-size:19.5px;font-stretch:70%}.hechos time{font-size:14px;line-height:1.3;white-space:nowrap}.hechos p{flex:0 0 100%;font-size:15px;line-height:1.36;margin-top:2px}.hechos article:last-child{padding-right:46px}
+ .gran{margin-inline:-5vw;padding:12px 5vw}.gran::before{display:none}.hechos .gran h3{font-size:27px}.hechos .gran time{position:absolute;right:5vw;top:19px}.hechos .gran p{font-size:15.5px;line-height:1.36;margin-top:4px}
+ .num2{flex-wrap:nowrap;justify-content:space-between;gap:10px;padding-top:9px}.num2 dl{gap:12px;padding-top:19px}.num2 dl:first-child{gap:20px}.num2 dl::before{font-size:14px}.num2 dd{font-size:34px}.num2 dt{font-size:14px;font-stretch:78%}.lg{display:none}
+ .rk .in{gap:9px}.rk .cabe{display:block}.rk .cabe p{font-size:16px;margin-top:2px}.rack{gap:42px;margin-bottom:56px}
+ .pan{margin-inline:calc(16px - 5vw);padding:9px 10px 12px}.gru{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:10px}.gru button{font-size:15px;min-height:40px}
+ .fil div{gap:6px}.fil button{min-height:40px;font-size:15.5px;font-stretch:82%;padding:0 10px 0 8px}
+ .uds{gap:10px}.uds .luz{padding:15px 14px 12px;max-height:240px}.uds .luz h3{font-size:21px;font-stretch:72%}.uds.uno .luz h3{font-size:25px}.uds .luz p{font-size:16px;line-height:1.32;margin-top:5px}.uds.uno .luz p{font-size:17px}.uds small{font-size:15px;line-height:1.35;margin-top:8px}
+}
+@media(max-width:559px) and (min-height:760px){.rack{gap:54px}.gru button{min-height:46px}.fil div{gap:9px}.fil button{min-height:48px;font-size:17px}.uds .luz{max-height:300px;padding:20px 16px}.uds .luz p{font-size:17px}.uds.uno .luz h3{font-size:29px}.uds.uno .luz p{font-size:19px}.uds small{font-size:16.5px}}
+@media(max-width:559px) and (min-height:780px){.crono{display:block;padding-top:27px}.crono li,.crono li.pzb{height:14px;font-size:0;padding:0}.cga span{display:none}.anos i{font-size:14px;padding-left:3px;font-stretch:75%}.hoy{bottom:-3px}.anos i:nth-child(6){color:transparent}.hoy span{font-size:14px;line-height:20px;padding:0 5px}.hechos p{font-size:15.5px}}
+@media(max-width:559px) and (min-height:860px){.lg{display:inline}}
+@media(max-width:559px) and (max-height:690px){.vida .in{gap:7px}.hechos{gap:7px}.hechos article:not(.gran){padding-top:6px}.gran{padding-block:10px}.rack{gap:34px}}
+@media(max-width:559px) and (max-height:650px){.hechos p,.hechos .gran p{font-size:14.5px;line-height:1.32}}
+@media(max-width:559px) and (max-height:600px){.part.vida,.part.rk{padding-block:12px 8px}.hechos p,.hechos .gran p{font-size:14px;line-height:1.3}.hechos h3{font-size:18px}.hechos .gran h3{font-size:23px}.hechos .gran time{top:14px}.num2 dd{font-size:28px}.xs{display:none}.hechos article:last-child{padding-right:52px}.rk .cabe p{display:none}.rack{gap:26px;margin-bottom:54px}.gru button,.fil button{min-height:38px}.uds .luz{padding:12px 12px 8px}.uds .luz h3,.uds.uno .luz h3{font-size:19px}.uds .luz p,.uds.uno .luz p{font-size:15px;line-height:1.25;margin-top:3px}.uds small{font-size:14px;line-height:1.3;margin-top:4px}}
+@media(max-width:379px){.uds small{font-size:14px;line-height:1.3;margin-top:6px}.ya{font-size:14px;font-stretch:78%;padding:8px}.num2 dl{gap:9px}.num2 dd{font-size:30px}}
+@media(pointer:coarse) and (max-height:500px){.part.rk{height:auto}.crono{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.wall{opacity:.2!important}}
 </style><script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.className="js"</script></head><body>
 
@@ -450,27 +485,30 @@ video{display:block;width:100%;height:auto}
 <div class="tabs" id="tabs" role="group" aria-label="Máquinas del taller"><button aria-pressed="true">Impresora 3D</button><button aria-pressed="false">Brazo robótico</button></div>
 </section>
 
-<section class="part " id="trayectoria" data-n="Trayectoria"><div class="in"><div class="cv"><div><h2>Trayectoria</h2>
- <div class="job"><span>Nov. <i class="nm">20</i>26 – ene. <i class="nm">20</i>27</span><div><h3>CGA Finanz, asesor y gestor</h3><p><b>Asesoría, gestión y venta de fibra.</b> También les he preparado documentos y contratos, la marca, la web, la ficha de Google y alguna automatización.</p></div></div>
- <div class="job"><span>2025 – hoy</span><div><h3>PuntoZero, cofundador</h3><p><b>Más de 10 clientes, contentos y demostrables:</b> diez de sus webs están enlazadas en esta página. Trato con ellos desde la primera entrevista hasta la entrega, con Scrum y Kanban.</p></div></div>
- <div class="job"><span>2024 – 2028</span><div><h3>Grado en Ingeniería Informática</h3><p><b>No estoy solo pasando por la carrera:</b> puedo aportar cartas de recomendación de mi profesorado. Universidad de Córdoba, mención en Ingeniería del Software, ahora en 3.º.</p></div></div>
- <div class="job"><span>2025 – 2026</span><div><h3>Consejo de Estudiantes<i class="nm"> de la UCO</i>, tesorero</h3><p><b>Responsable del dinero de todos:</b> presupuesto, cuentas y voto en la mesa en representación del alumnado.</p></div></div>
- <div class="job"><span>2021 – 2026</span><div><h3>Camarero</h3><p>Cinco años de cara al público<i class="nx"> mientras estudiaba</i>.<i class="nx"> Por eso sé lo que una carta digital tiene que resolver en plena hora punta.</i></p></div></div></div>
- <div><h2>Con qué trabajo</h2><dl class="skills">
- <div><dt>Lenguajes</dt><dd>C, C++, Java, Python, SQL, JavaScript, HTML y CSS</dd></div>
- <div><dt>Back-end y datos</dt><dd>APIs REST, MySQL, PostgreSQL</dd></div>
- <div><dt>Requisitos y método</dt><dd>ERS (IEEE 830, ISO 29148), UML, casos de uso, historias de usuario, Scrum, Kanban</dd></div>
- <div><dt>Herramientas</dt><dd>Git, Docker, Linux, Jira, Trello</dd></div>
- <div><dt>IA</dt><dd>Agentes con Claude, Codex y Antigravity, y modelos en local</dd></div>
- <div><dt>Hardware</dt><dd>Arduino, ESP32 (me hice un Stream Deck con pantalla OLED), modelado e impresión 3D</dd></div>
- <div><dt>Idiomas</dt><dd>Español nativo, inglés (preparando el C1)</dd></div></dl></div></div></div></section>
+<section class="part vida" id="trayectoria" data-n="Trayectoria"><div class="in">
+<div class="cabe"><h2>Trayectoria</h2><p class="ya">Disponible desde hoy</p></div>
+<div class="crono" aria-hidden="true"><div class="anos"><i>2021</i><i>2022</i><i>2023</i><i>2024</i><i>2025</i><i>2026</i><i>2027</i><i>2028</i></div><ul>
+<li class="pzb" style="--a:50.00%;--w:24.88%"><span>PuntoZero</span></li><li class="gra" style="--a:46.25%;--w:47.50%"><span>Grado en Ingeniería Informática</span><b style="left:60.3%"></b></li><li class="cga" style="--a:73.25%;--w:2.25%"><span>CGA Finanz</span></li><li class="con" style="--a:50.00%;--w:24.88%"><span>Consejo de Estudiantes</span></li><li class="cam" style="--a:0.00%;--w:74.88%"><span>Camarero</span></li><li class="lib" style="--a:74.88%;--w:25.12%"><span>Disponible desde hoy</span></li>
+</ul><div class="hoy" style="left:74.88%"><span>Hoy</span></div></div>
+<div class="hechos"><article class="gran"><h3>PuntoZero, cofundador</h3><time>2025 – hoy</time>
+<p><b>Más de 10 clientes, contentos y demostrables.</b> Trato con ellos desde la primera entrevista hasta la entrega, y después les paso una encuesta de satisfacción<i class="nm"> para saber qué mejorar</i>.</p>
+<div class="num2"><dl><div><dt>clientes</dt><dd>+10</dd></div><div><dt>webs aquí</dt><dd>10</dd></div></dl><dl data-t="Y en WushuChamp"><div><dt>requisitos</dt><dd>82</dd></div><div><dt>casos de uso</dt><dd>79</dd></div><div><dt>pruebas</dt><dd>572</dd></div></dl></div></article>
+<article><h3>Grado en Ingeniería Informática</h3><time>2024 – 2028</time><p><b>Recomendado por profesores de la EPSC.</b> No estoy solo pasando por la carrera<i class="lg">: estoy en 3.º, en la Universidad de Córdoba, con mención en Ingeniería del Software</i>.</p></article>
+<article><h3>CGA Finanz, asesor y gestor</h3><time>Nov. <i class="nm">20</i>26 – ene. <i class="nm">20</i>27</time><p><b>Asesoría, gestión y venta de fibra.</b> También documentos y contratos, la marca, la web, la ficha de Google y alguna automatización.</p></article>
+<article><h3>Consejo de Estudiantes, tesorero</h3><time>2025 – 2026</time><p><b>Responsable del dinero de todos:</b> presupuesto, cuentas y voto en la mesa en representación del alumnado.</p></article>
+<article><h3>Camarero</h3><time>2021 – 2026</time><p><i class="xs">Cinco años de cara al público mientras estudiaba.</i><i class="nm"> Por eso sé lo que una carta digital tiene que resolver en plena hora punta.</i></p></article></div></div></section>
+
+<section class="part rk" id="herramientas" data-n="Con qué trabajo"><div class="in">
+<div class="cabe"><h2>Con qué trabajo</h2><p>Elige una<i class="nm"> herramienta</i> y verás dónde la he usado<i class="pc">, o pulsa un proyecto</i>.</p></div>
+<div class="rack" id="rack"><div class="pan"><div class="gru" id="gru" role="group" aria-label="Tipos de herramientas"></div><div id="tomas"></div></div>
+<svg id="hilos" aria-hidden="true"></svg><ul class="uds" id="uds" aria-live="off"></ul></div></div></section>
 
 <section class="part fab code" id="codigo" data-n="Código"><div class="in"><div class="repos"><h2>Código abierto de la carrera</h2><ul id="repos"></ul></div></div></section>
 
 </main>
 
 <footer class="part fin" id="contacto" data-n="Contacto"><div class="focos" aria-hidden="true"><i></i><i></i></div><img class="yo" src="img/dario-luz.webp" width="1000" height="1000" loading="lazy" alt="">
-<div class="in"><h2>¿Hablamos?</h2><p>Busco mi primer puesto como ingeniero de requisitos o de software. Y si tienes un negocio, en PuntoZero te hacemos la web.</p>
+<div class="in"><h2>¿Hablamos?</h2><p>Busco mi primer puesto como ingeniero de requisitos o de software, y puedo empezar hoy. Y si tienes un negocio, en PuntoZero te hacemos la web.</p>
 <a class="num" href="tel:+34643605384" aria-label="Teléfono 643 605 384">643 605 384</a>
 <div class="btns"><a class="wa" href="https://wa.me/34643605384?text=Hola%2C%20Dar%C3%ADo.%20He%20visto%20tu%20portfolio."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a><a class="call" href="tel:+34643605384"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>Llamar</a></div>
 <ul class="mas"><li><a href="mailto:dariioacostaa06@gmail.com">dariioacostaa06@gmail.com</a></li><li><a href="https://puntozerosl.es">puntozerosl.es</a></li><li><a href="https://github.com/Dario-Acosta-Sanchez">GitHub</a></li></ul></div></footer>
@@ -686,6 +724,82 @@ const go=async()=>{try{const T=await import('https://cdn.jsdelivr.net/npm/three@
 new IntersectionObserver(([e],o)=>{if(e.isIntersecting){o.disconnect();go()}},{rootMargin:'900px'}).observe(cv)}
 
 /* Carrusel de webs */
+/* Con qué trabajo: cada tecnología se conecta con un cable al proyecto donde la he usado */
+{const D={wu:'WushuChamp',fab:'Fábrica PuntoZero',pz:'PuntoZero',uni:'App de competiciones de wushu',ref:'Refugio de animales, en la carrera',eco:'EcoCampus, en la carrera',uco:'Prácticas de la carrera',srv:'Mi servidor y mis equipos',tal:'El taller',cga:'CGA Finanz',idi:'Idiomas'};
+const T=[
+['Lenguajes',[
+['C',{uco:'Procesos, señales e hilos en Sistemas Operativos, y un juego en red con sockets hecho en equipo.'}],
+['C++',{uco:'Simulación de etapas ciclistas, con 25 pruebas.',tal:'El control del brazo robótico, con Arduino.'}],
+['Java',{ref:'La aplicación de gestión del refugio, hecha entre cuatro.'}],
+['Python',{fab:'El programa que organiza todos los encargos.'}],
+['JavaScript',{pz:'Cartas digitales y webs interactivas para clientes.',uni:'Toda la parte web, pensada para gente mayor.'}],
+['TypeScript',{wu:'La aplicación entera: el servidor, las reglas y las pantallas.'}],
+['SQL',{uni:'La hora estimada de cada tapiz se calcula en la base de datos.',uco:'Consultas y PL/SQL con cursores.'}],
+['HTML y CSS',{pz:'Las webs de clientes, adaptadas al móvil.'}]]],
+['Web',[
+['React',{wu:'Las pantallas del público, los jueces y la mesa.'}],
+['Node y Fastify',{wu:'El servidor que lleva el campeonato.'}],
+['WebSockets',{wu:'El juez puntúa y el marcador cambia al instante en todas las pantallas.'}],
+['Spring Boot',{ref:'Las páginas y la API de la aplicación.'}],
+['FastAPI',{fab:'El panel desde el que sigo cada encargo.'}],
+['API REST',{ref:'Animales, recintos, visitas y adopciones.',wu:'Con su contrato escrito y documentado.'}]]],
+['Datos',[
+['PostgreSQL y Supabase',{uni:'Cuentas, permisos para cada papel y horarios.'}],
+['MySQL',{ref:'La base de datos del refugio, diseñada en equipo.'}],
+['SQLite',{wu:'Guarda inscripciones, combates y resultados.',fab:'Guarda la cola de encargos y sus informes.'}],
+['Oracle',{uco:'Las prácticas de Bases de Datos.'}]]],
+['Requisitos',[
+['ERS (IEEE 830 e ISO 29148)',{wu:'82 requisitos, del estudio con el cliente y de leer seis reglamentos.',eco:'64 requisitos, hechos en grupo.'}],
+['Casos de uso',{wu:'79, de la inscripción al podio.',eco:'El diagrama del sistema, en grupo.'}],
+['UML',{eco:'Diagramas de casos de uso y de colaboración.'}],
+['Scrum, Kanban e historias de usuario',{pz:'Así organizo el trabajo y los objetivos del equipo.'}],
+['Encuestas de satisfacción',{pz:'Pregunto a cada cliente cómo ha ido y hago seguimiento por WhatsApp.'}]]],
+['Programas',[
+['Git',{ref:'Ramas y revisiones entre cuatro personas.',pz:'Cada web tiene su repositorio.'}],
+['Docker',{uni:'La base de datos de pruebas funciona en un contenedor.'}],
+['Vitest',{wu:'572 pruebas automáticas, todas en verde.'}],
+['Playwright',{wu:'Abre la aplicación y la recorre como lo haría una persona.'}],
+['Jira y Trello',{pz:'Los tableros para repartir y seguir las tareas.'}],
+['Word, Excel y PowerPoint',{cga:'Documentos y contratos.',pz:'Listados de clientes en Excel.'}]]],
+['IA',[
+['Claude, Codex y Antigravity',{fab:'Varios agentes se reparten cada web: uno la prepara, otros la programan y otro la revisa.'}],
+['Modelos en local',{fab:'Uno redacta fichas y textos sin salir de mi equipo.'}],
+['Automatizaciones',{pz:'Avisos y campañas a clientes por WhatsApp.',cga:'Alguna tarea del día a día.'}]]],
+['Hardware',[
+['Mi propio servidor',{srv:'Lo he configurado yo, con Linux. La Fábrica funciona ahí.'}],
+['Linux',{srv:'Lo uso a diario, en el servidor y en mi portátil.'}],
+['Montaje de equipos',{srv:'Los monto pieza por pieza y los configuro yo.'}],
+['Arduino y ESP32',{tal:'Un brazo robótico y un Stream Deck con pantalla OLED.'}],
+['Impresión 3D',{tal:'Modelo las piezas y las preparo para imprimir.'}]]],
+['Idiomas',[
+['Español',{idi:'Mi lengua materna.'}],
+['Inglés',{idi:'Tengo nivel, pero todavía no el título: estoy preparando el C1.'}]]]];
+/* Lo que se lee al pulsar un proyecto entero */
+const P={wu:'TypeScript de principio a fin, con React, Fastify, WebSockets y SQLite. Antes de programar, 82 requisitos y 79 casos de uso.',fab:'Python, FastAPI y SQLite, con Claude y Codex repartiéndose el trabajo y un modelo en local para los textos.',pz:'Webs con HTML, CSS y JavaScript, el trabajo repartido con Scrum y Kanban, y una encuesta a cada cliente.',uni:'JavaScript, con PostgreSQL y Supabase, y las pruebas en Docker.',ref:'Java con Spring Boot y MySQL, una API REST y Git entre cuatro personas.',eco:'64 requisitos, casos de uso y diagramas UML, hechos en grupo.',uco:'C, C++ y Oracle: procesos, hilos, sockets, objetos y consultas.',srv:'El servidor lo he configurado yo, con Linux. Mis equipos los monto pieza por pieza.',tal:'Un brazo robótico con Arduino y C++, un Stream Deck con ESP32 y piezas impresas en 3D.',cga:'Documentos y contratos, y alguna tarea del día a día automatizada.',idi:'Español nativo. En inglés tengo nivel y estoy preparando el C1.'};
+const baja=n=>/^(Casos|Encuestas|Montaje|Modelos|Automatiz|Mi |Impresión)/.test(n)?n[0].toLowerCase()+n.slice(1):n;
+const sec=$('herramientas'),rack=$('rack'),uds=$('uds'),svg=$('hilos'),COL=['#ff3d48','#2f7dff'],L=[];
+$('gru').innerHTML=T.map(([g],i)=>`<button aria-pressed="${!i}">${g}</button>`).join('');
+$('tomas').innerHTML=T.map(([g,t],i)=>`<div class="fil${i?'':' ve'}"><b>${g}</b><div>${t.map(([n,u])=>{L.push([n,u,i]);return `<button aria-pressed="false"><i></i>${n}</button>`}).join('')}</div></div>`).join('');
+uds.innerHTML=Object.entries(D).map(([k,n])=>`<li id="u-${k}"><i></i><h3><button>${n}</button></h3><p></p><small></small></li>`).join('');
+const bot=[...document.querySelectorAll('#tomas button')],fil=[...document.querySelectorAll('.fil')],tab=[...$('gru').children];
+const RV=matchMedia('(max-width:1000px)');let act=-1,par=[],raf=0,t0=0,reloj=0,ve=false,suyo=false;
+const pinta=n=>{const R=rack.getBoundingClientRect(),t=(n-t0)/1000,k=calm?1:clamp(t/.42),v=1-(1-k)**3,mv=RV.matches;let h='';
+ par.forEach(([j,id,col],i)=>{const q=bot[j].firstElementChild.getBoundingClientRect(),x=q.left+q.width/2-R.left,y=q.top+q.height/2-R.top,p=$('u-'+id).firstElementChild.getBoundingClientRect(),fx=p.left+p.width/2-R.left,fy=p.top+p.height/2-R.top,X=x+(fx-x)*v,Y=y+(fy-y)*v,o=calm?0:Math.exp(-t*3.2)*Math.sin(t*15+i),c=mv?`C${x} ${y+(Y-y)*.55} ${X+o*16} ${Y-(Y-y)*.5} ${X} ${Y}`:`C${x+(X-x)*.18} ${y+(54+o*46)*v} ${X-(X-x)*.42-20*v} ${Y+(38+o*46)*v} ${X} ${Y}`,d=`M${x} ${y}${c}`;
+ h+=`<path d="${d}" stroke="#07080c" stroke-width="10"/><path d="${d}" stroke="${col}" stroke-width="6"/><path d="${d}" stroke="#ffffff66" stroke-width="1.6"/>`});svg.innerHTML=h};
+const anima=()=>{cancelAnimationFrame(raf);t0=performance.now();const f=n=>{pinta(Math.max(n,t0));if(!calm&&n-t0<1700)raf=requestAnimationFrame(f)};pinta(t0);if(calm)setTimeout(()=>pinta(performance.now()),30);else raf=requestAnimationFrame(f)};
+const tec=id=>L.filter(l=>l[1][id]).map(l=>l[0]);
+const luce=(g,on,txt)=>{bot.forEach((b,i)=>b.setAttribute('aria-pressed',on.includes(i)));tab.forEach((b,i)=>b.setAttribute('aria-pressed',i===g));fil.forEach((b,i)=>b.classList.toggle('ve',i===g));uds.classList.toggle('uno',Object.keys(txt).length===1);
+ [...uds.children].forEach(e=>{const id=e.id.slice(2),v=txt[id];e.classList.toggle('luz',!!v);if(v){e.style.setProperty('--c',v[0]);e.children[2].textContent=v[1];e.children[3].textContent=v[2]}});anima()};
+const pon=k=>{act=k;const [n,u,g]=L[k],txt={};par=Object.keys(u).map((id,i)=>{const o=tec(id).filter(x=>x!==n);txt[id]=[COL[i],u[id],o.length&&id!=='idi'?'También aquí: '+o.slice(0,RV.matches?5:9).map(baja).join(', ')+'.':''];return[k,id,COL[i]]});bot.forEach(b=>b.style.removeProperty('--c'));luce(g,[k],txt)};
+const proy=id=>{const js=L.map((l,j)=>l[1][id]?j:-1).filter(j=>j>=0);act=js[0];par=js.map((j,i)=>[j,id,COL[i%2]]);js.forEach((j,i)=>bot[j].style.setProperty('--c',COL[i%2]));luce(L[act][2],js,{[id]:['#ff3d48',P[id],'']})};
+const paseo=['React','Casos de uso','Mi propio servidor','Claude, Codex y Antigravity','SQL','Vitest','Montaje de equipos','Encuestas de satisfacción','Spring Boot'].map(n=>L.findIndex(l=>l[0]===n));let vez=0;
+const sigue=()=>{clearTimeout(reloj);if(suyo||calm||!ve)return;reloj=setTimeout(()=>{vez=(vez+1)%paseo.length;pon(paseo[vez]);sigue()},3600)};
+const mia=k=>{suyo=true;clearTimeout(reloj);uds.setAttribute('aria-live','polite');pon(k)};
+bot.forEach((b,k)=>b.onclick=()=>mia(k));tab.forEach((b,g)=>b.onclick=()=>mia(L.findIndex(l=>l[2]===g)));
+[...uds.children].forEach(e=>e.onclick=()=>{if(RV.matches)return;mia(act);proy(e.id.slice(2))});
+new ResizeObserver(()=>{if(act>=0&&ve)pinta(performance.now())}).observe(rack);
+new IntersectionObserver(([e])=>{ve=e.isIntersecting;if(ve){if(act<0)pon(paseo[0]);else anima();sigue()}else clearTimeout(reloj)},{threshold:.4}).observe(sec)}
+
 /* Más webs de clientes: anillo de móviles. Se gira arrastrando, con las flechas o tocando un móvil */
 {const sec=$('clientes'),orb=$('orb'),N=G.length,P=360/N,mod=(a,n)=>((a%n)+n)%n;
 orb.innerHTML=G.map(([i,t])=>`<div><img data-src="img/${i}-movil.jpg" alt="" draggable="false"><i></i></div>`).join('');
